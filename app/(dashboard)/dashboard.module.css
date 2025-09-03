@@ -1,0 +1,16 @@
+.dashboardContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.dashboardContent {
+  margin-top: 20px;
+}
+
+
+@media (max-width: 768px) {
+  .dashboardContainer {
+    padding: 10px;
+  }
+}
