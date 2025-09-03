@@ -1,3 +1,4 @@
+import Link from "next/link";
 import "./globals.css";
 
 export const metadata = {
@@ -10,13 +11,13 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <nav style={{ padding: "1rem", backgroundColor: "#1d1d1d" }}>
-          <a href="/" style={{ marginRight: "1rem" }}>
+          <Link href="/" style={{ marginRight: "1rem" }}>
             Home
-          </a>
-          <a href="/add-school" style={{ marginRight: "1rem" }}>
+          </Link>
+          <Link href="/add-school" style={{ marginRight: "1rem" }}>
             Add School
-          </a>
-          <a href="/show-schools">View Schools</a>
+          </Link>
+          <Link href="/show-schools">View Schools</Link>
         </nav>
         <main>{children}</main>
       </body>
